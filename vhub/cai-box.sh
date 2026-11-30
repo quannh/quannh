@@ -7,8 +7,12 @@
 #
 #   curl -fsSL https://raw.githubusercontent.com/quannh/quannh/main/vhub/cai-box.sh | sudo bash -s -- --tailscale-authkey <khóa>
 #
+# Chạy box bằng Docker (cups, airsaned, vhubd trong container — Q15): thêm `-s -- --docker` sau `sudo bash`
+# (lần đầu chuyển box đang cài máy chủ); box đã chuyển (có /opt/stacks/vhub/compose.yaml) tự nâng cấp bản Docker.
+#
 # Script này chỉ tải gói cài đúng phiên bản bên dưới từ GitHub Releases, KIỂM SHA-256 ghim sẵn
-# (gói bị tráo ⇒ dừng, không cài), giải nén rồi chạy vhub-box.sh (cài lại nhiều lần vẫn an toàn).
+# (gói bị tráo ⇒ dừng, không cài), giải nén rồi chạy vhub-box.sh hoặc vhub-box-docker.sh (ảnh Docker kiểm theo
+# SHA-256 ghim trong ANH-DOCKER.txt của chính gói này; cài lại nhiều lần vẫn an toàn).
 # Tệp này do scripts/phat-hanh.sh của repo mã nguồn sinh ra — đừng sửa tay.
 
 vhub_cai_box() {
@@ -17,9 +21,9 @@ vhub_cai_box() {
   # SIGHUP ⇒ xóa thư mục gói trong khi vhub-box.sh (bỏ qua SIGHUP) còn đang cài từ đó.
   # Lệnh con kế thừa, nên vhub-box.sh cũng bỏ qua ngay từ đầu.
   trap '' HUP
-  local ver="2.3.22"
-  local url="https://github.com/quannh/quannh/releases/download/vhub-2.3.22/vhub-box-arm64-2.3.22.tar.gz"
-  local sha="c9d5347f500d8d16b4f70bd6e8fa16c5e59f9e84c84c81eda902d021d96a388d"
+  local ver="2.3.23"
+  local url="https://github.com/quannh/quannh/releases/download/vhub-2.3.23/vhub-box-arm64-2.3.23.tar.gz"
+  local sha="21747b3d94a0d86175de56ec7d0014270cc5e4db14f906d85cc8706614c8e357"
 
   if [ "$(id -u)" != 0 ]; then
     echo "[LỖI] Cần quyền root — chạy: curl -fsSL … | sudo bash" >&2
@@ -48,11 +52,21 @@ vhub_cai_box() {
   tar xzf "$tmp/goi.tar.gz" -C "$tmp" --no-same-owner --no-same-permissions
   chown -R root:root "$tmp"
   chmod -R u+rwX,go+rX,go-w "$tmp"
-  chmod 0755 "$tmp/vhub-box.sh" "$tmp"/*-arm64
+  chmod 0755 "$tmp/vhub-box.sh" "$tmp/vhub-box-docker.sh" "$tmp/vhub-box-quay-lai.sh" "$tmp"/*-arm64
 
+  # --docker chỉ dành cho script này (chọn bộ cài), không chuyển tiếp.
+  local script=vhub-box.sh a args=()
+  for a in "$@"; do
+    case "$a" in
+      --docker) script=vhub-box-docker.sh ;;
+      *) args+=("$a") ;;
+    esac
+  done
+  [ ! -f /opt/stacks/vhub/compose.yaml ] || script=vhub-box-docker.sh
+  echo "[vhub] chạy $script"
   # </dev/null: script đang được bash đọc từ đường ống `curl | bash` — chương trình con đọc stdin
   # sẽ «nuốt» phần còn lại của script. vhub-box.sh không hỏi gì khi không có bàn phím.
-  "$tmp/vhub-box.sh" "$@" </dev/null
+  "$tmp/$script" "${args[@]}" </dev/null
 }
 
 # Gọi ở dòng CUỐI: bash phải đọc hết tệp trước khi chạy (tải dở giữa chừng ⇒ không chạy nửa script).
