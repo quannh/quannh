@@ -13,9 +13,13 @@
 
 vhub_cai_box() {
   set -euo pipefail
-  local ver="2.3.19"
-  local url="https://github.com/quannh/quannh/releases/download/vhub-2.3.19/vhub-box-arm64-2.3.19.tar.gz"
-  local sha="5a260706129cfd68662e57d8ce49637705dfd5babd4801bf4ca69b1688c9d70e"
+  # SSH rớt (SIGHUP) không được giết bash này: bash không tương tác vẫn chạy bẫy EXIT khi nhận
+  # SIGHUP ⇒ xóa thư mục gói trong khi vhub-box.sh (bỏ qua SIGHUP) còn đang cài từ đó.
+  # Lệnh con kế thừa, nên vhub-box.sh cũng bỏ qua ngay từ đầu.
+  trap '' HUP
+  local ver="2.3.20"
+  local url="https://github.com/quannh/quannh/releases/download/vhub-2.3.20/vhub-box-arm64-2.3.20.tar.gz"
+  local sha="fe42aaf35f175c987126d655cd3d20be4b681b58bf4f0994deadc31804822f83"
 
   if [ "$(id -u)" != 0 ]; then
     echo "[LỖI] Cần quyền root — chạy: curl -fsSL … | sudo bash" >&2

@@ -1,10 +1,10 @@
 {
- "version": "2.3.19",
- "tag": "vhub-2.3.19",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.19/vhub.exe",
- "sha256": "9a72b8fdc400f24c14527e8b29be87b12aa0315d2f5c02753540ed8941cb5df3",
- "size": 37646848,
- "date": "2026-11-11",
- "notes": "Bộ cài box hỗ trợ Debian 12; cập nhật box chờ máy tính in xong.",
- "commit": "78f4f4f7eee5d8ebb86628d8090bb2186f1dfedd"
+ "version": "2.3.20",
+ "tag": "vhub-2.3.20",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.20/vhub.exe",
+ "sha256": "979c91c2768a25a975a4357fd4a476ff0962d4362920835b8114162d7333abc1",
+ "size": 37802496,
+ "date": "2026-11-30",
+ "notes": "Sửa lỗi cổng USB của box bị treo khi máy in bị ngắt lúc đang gắn; app báo rõ khi gắn lỗi kéo dài hoặc box cần khởi động lại.",
+ "commit": "d44944a7ac47f16154a7f9814a3ef12b271ac626"
 }
