@@ -1,10 +1,10 @@
 {
- "version": "2.3.21",
- "tag": "vhub-2.3.21",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.21/vhub.exe",
- "sha256": "379506e9fc9733af8b8c3377be599c2043de8833b58e82a59ece7bab3d9c347f",
+ "version": "2.3.22",
+ "tag": "vhub-2.3.22",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.22/vhub.exe",
+ "sha256": "d3c6df13c2b779397d7a3348ef290c16e8dd6761e137263ad2fcbcc159f9531e",
  "size": 37802496,
  "date": "2026-11-30",
  "notes": "Sửa lỗi in từ điện thoại không ra máy in khi máy tính đang gắn máy in đó; sửa lỗi máy in không gắn được sau khi bị ngắt lúc đang gắn.",
- "commit": "ef677d8448bbd239c8095e851990ea7158138231"
+ "commit": "814474b0d10ae010a1e9667b14d47158fb321a1c"
 }
