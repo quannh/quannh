@@ -1,10 +1,10 @@
 {
- "version": "2.3.24",
- "tag": "vhub-2.3.24",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.24/vhub.exe",
- "sha256": "0e7ce8dced2b8fb3f16ec2128464bab1c3eda0c4e4e7f87eb3c7c2b518352e0e",
+ "version": "2.3.25",
+ "tag": "vhub-2.3.25",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.25/vhub.exe",
+ "sha256": "7384d9148b62d73f46bdc9a15d11c9c20e54a933e5613b431bb6eadb054c6e6e",
  "size": 37802496,
  "date": "2026-12-01",
- "notes": "Box chạy bằng Docker; điện thoại in khi máy tính đang giữ máy in thì lệnh đứng chờ thay vì hỏng; báo máy in không nhận dữ liệu (kẹt/hết giấy); trang theo dõi máy in trên box.",
- "commit": "01228f5d1686215b135bc34f7c389030233bb06c"
+ "notes": "Box chạy bằng Docker; sửa bộ cài lần chuyển đầu; bỏ máy quét trùng.",
+ "commit": "ae801c5bac316b22806594252de25489bc644a2d"
 }
