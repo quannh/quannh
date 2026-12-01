@@ -1,10 +1,10 @@
 {
- "version": "2.3.25",
- "tag": "vhub-2.3.25",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.25/vhub.exe",
- "sha256": "7384d9148b62d73f46bdc9a15d11c9c20e54a933e5613b431bb6eadb054c6e6e",
- "size": 37802496,
+ "version": "2.3.26",
+ "tag": "vhub-2.3.26",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.26/vhub.exe",
+ "sha256": "d81f09763eeddc0d88ea914640d7f2f09510cc752c814ec048e5668e5eb5adc5",
+ "size": 37803520,
  "date": "2026-12-01",
- "notes": "Box chạy bằng Docker; sửa bộ cài lần chuyển đầu; bỏ máy quét trùng.",
- "commit": "ae801c5bac316b22806594252de25489bc644a2d"
+ "notes": "Trang theo dõi máy in trên box làm lại: sơ đồ dòng chảy lệnh in theo thời gian thực.",
+ "commit": "f5266892254e635e6e9ce476b38d087abd0fbd06"
 }
