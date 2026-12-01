@@ -1,10 +1,10 @@
 {
- "version": "2.3.32",
- "tag": "vhub-2.3.32",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.32/vhub.exe",
- "sha256": "6e5e31f6690d171642e8a4054793be63ed49338a10f8df6b5b3c1a4de8d1c012",
- "size": 37931008,
+ "version": "2.3.33",
+ "tag": "vhub-2.3.33",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.33/vhub.exe",
+ "sha256": "23281add734d3a21c2e4143aa828c7e74f08047700dd7aad16967386e2c5959b",
+ "size": 37932032,
  "date": "2026-12-02",
- "notes": "Box khóa thiết bị USB đang cho máy tính dùng để dịch vụ quét không chạm vào (sửa lỗi máy tính mất máy in khi box khởi động lại phần quét); gồm các sửa VirtualHere 2.3.30–2.3.31",
- "commit": "fc073bd89457d887e9b2854efb81bd9e136afb02"
+ "notes": "Trang theo dõi máy in cài được lên màn hình điện thoại (in.vienthietke.com); bấm vào ô điện thoại, máy tính, box để xem chi tiết; box tự cập nhật khi máy tính đổi tên",
+ "commit": "31231f54ee0dea9a6486c50f49289741b2c07a3a"
 }
