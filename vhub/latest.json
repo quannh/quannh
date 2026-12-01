@@ -1,10 +1,10 @@
 {
- "version": "2.3.27",
- "tag": "vhub-2.3.27",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.27/vhub.exe",
- "sha256": "a1ed153879c65aaaf72aec08cf08fbd5fb1a93fbcf3fe3c1572ae065280afa06",
- "size": 37803520,
+ "version": "2.3.28",
+ "tag": "vhub-2.3.28",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.28/vhub.exe",
+ "sha256": "ca0160047dc8e9fd31a52b3b55178b7e44e3da673d7969077a3983acb1e97c2c",
+ "size": 37805056,
  "date": "2026-12-01",
- "notes": "Trang theo dõi máy in: thêm luồng VirtualHere, quét, máy in rút; sửa các chỗ dễ nhầm.",
- "commit": "9a16b3b357167f9abfd932cc3ceae0176be9e1d7"
+ "notes": "Chế độ VirtualHere: box tự lấy lại máy in cho lệnh từ điện thoại khi máy tính rảnh.",
+ "commit": "74baa05e139e9d3e07d594499c8e7efa38ac8a9e"
 }
