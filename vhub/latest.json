@@ -1,10 +1,10 @@
 {
- "version": "2.3.29",
- "tag": "vhub-2.3.29",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.29/vhub.exe",
- "sha256": "dbe4bd069d2d23760a77a942d7c76dfbb088c2b6a6bc2ae4c998920e1bd804a4",
- "size": 37902848,
+ "version": "2.3.30",
+ "tag": "vhub-2.3.30",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.30/vhub.exe",
+ "sha256": "5437ed053b954c8d171af04065f96664d9daa08dadcb28f24b6d69ec157e4156",
+ "size": 37931008,
  "date": "2026-12-01",
- "notes": "Tách đường theo máy in (mỗi máy in chọn vhub hoặc VirtualHere); VirtualHere chạy riêng, vhub hỏng vẫn còn; trang theo dõi :8093 có Hướng dẫn và nhịp đang sống",
- "commit": "6e96fad4f6818be4db380bc06911b97014f7f06e"
+ "notes": "Dọn giữ máy in sót khi VirtualHere dừng; tùy chọn VirtualHere tự bật khi vhub ngừng quá 5 phút (mặc định tắt); phân biệt lấy lại máy in cho lệnh in/quét; app nhớ cổng lần trước; bộ cài không báo nhầm VirtualHere do vhub quản lý",
+ "commit": "62dcfe99a788fdb237e05831549942e216074743"
 }
