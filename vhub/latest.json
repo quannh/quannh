@@ -1,10 +1,10 @@
 {
- "version": "2.3.35",
- "tag": "vhub-2.3.35",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.35/vhub.exe",
- "sha256": "a5b08c4fb7469f4b4822543f87157ddcc52f1ceadac67d09f5179a1c24bb01d1",
- "size": 37932032,
+ "version": "2.3.36",
+ "tag": "vhub-2.3.36",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.36/vhub.exe",
+ "sha256": "32c03a3e0d784db00d40e980e5bf47f99dd5bf46a825f2f864e212b912fefd77",
+ "size": 37934080,
  "date": "2026-12-02",
- "notes": "Sửa lỗi in từ iPhone (phần in của box bị sập mỗi lần iPhone gửi tài liệu): quay CUPS về bản ổn định 2.4.2-3+deb12u9",
- "commit": "a09a6f59b5c8fd6702b6ea32816c1fa4c2f22345"
+ "notes": "Lệnh in dừng giữa chừng (hết giấy, tắt máy in) thì box tự in tiếp từ trang gợi ý thay vì in lại từ đầu; chờ máy in in xong 30 giây mới trả cho máy tính; không dò máy quét khi máy in đang in",
+ "commit": "c76473ba98ca3469d9c7f59a6d4313633914c526"
 }
