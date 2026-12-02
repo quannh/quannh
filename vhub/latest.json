@@ -1,10 +1,10 @@
 {
- "version": "2.3.34",
- "tag": "vhub-2.3.34",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.34/vhub.exe",
- "sha256": "549e62a6977f5a67d17b37dc02a57fe4ef987d76912b9898361707df0110f690",
+ "version": "2.3.35",
+ "tag": "vhub-2.3.35",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.35/vhub.exe",
+ "sha256": "a5b08c4fb7469f4b4822543f87157ddcc52f1ceadac67d09f5179a1c24bb01d1",
  "size": 37932032,
  "date": "2026-12-02",
- "notes": "Trang theo dõi máy in luôn nạp bản mới sau khi box cập nhật (kể cả qua in.vienthietke.com)",
- "commit": "9aa68ae0451c599faddf61e529297d229082466a"
+ "notes": "Sửa lỗi in từ iPhone (phần in của box bị sập mỗi lần iPhone gửi tài liệu): quay CUPS về bản ổn định 2.4.2-3+deb12u9",
+ "commit": "a09a6f59b5c8fd6702b6ea32816c1fa4c2f22345"
 }
