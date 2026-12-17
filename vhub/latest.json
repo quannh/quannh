@@ -1,10 +1,10 @@
 {
- "version": "2.3.37",
- "tag": "vhub-2.3.37",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.37/vhub.exe",
- "sha256": "40102d2793b7974c417918058ef724b86cf5230a3481553f5ed9f0c9d02636cf",
- "size": 37934592,
+ "version": "2.3.38",
+ "tag": "vhub-2.3.38",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.38/vhub.exe",
+ "sha256": "9cea6644f0c62a8c76512831f00df930ecc216297b1dfdc0e11d06460084ce1e",
+ "size": 37935616,
  "date": "2026-12-17",
- "notes": "Sửa: chọn in đen trắng trên điện thoại (iPhone, Android) mà máy in Epson vẫn in màu",
- "commit": "a4fc4daf66da791938d8ce9a6525a5bf67957a4f"
+ "notes": "Lệnh in hỏng khi xử lý tệp tự hủy sau 10 phút và báo «hãy in lại» trong Lịch sử; nhật ký máy in giữ đủ 8 tuần; bộ cài kiểm chế độ đen trắng",
+ "commit": "91ed117607e4e24046d8ecfef83f13d15836548f"
 }
