@@ -1,10 +1,10 @@
 {
- "version": "2.3.36",
- "tag": "vhub-2.3.36",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.36/vhub.exe",
- "sha256": "32c03a3e0d784db00d40e980e5bf47f99dd5bf46a825f2f864e212b912fefd77",
- "size": 37934080,
- "date": "2026-12-02",
- "notes": "Lệnh in dừng giữa chừng (hết giấy, tắt máy in) thì box tự in tiếp từ trang gợi ý thay vì in lại từ đầu; chờ máy in in xong 30 giây mới trả cho máy tính; không dò máy quét khi máy in đang in",
- "commit": "c76473ba98ca3469d9c7f59a6d4313633914c526"
+ "version": "2.3.37",
+ "tag": "vhub-2.3.37",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.37/vhub.exe",
+ "sha256": "40102d2793b7974c417918058ef724b86cf5230a3481553f5ed9f0c9d02636cf",
+ "size": 37934592,
+ "date": "2026-12-17",
+ "notes": "Sửa: chọn in đen trắng trên điện thoại (iPhone, Android) mà máy in Epson vẫn in màu",
+ "commit": "a4fc4daf66da791938d8ce9a6525a5bf67957a4f"
 }
