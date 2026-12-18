@@ -1,10 +1,10 @@
 {
- "version": "2.3.38",
- "tag": "vhub-2.3.38",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.38/vhub.exe",
- "sha256": "9cea6644f0c62a8c76512831f00df930ecc216297b1dfdc0e11d06460084ce1e",
+ "version": "2.3.39",
+ "tag": "vhub-2.3.39",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.39/vhub.exe",
+ "sha256": "ed824d6e209434f582ef56e8143b674bc839ba9a43980075171e6505c8f3516e",
  "size": 37935616,
- "date": "2026-12-17",
- "notes": "Lệnh in hỏng khi xử lý tệp tự hủy sau 10 phút và báo «hãy in lại» trong Lịch sử; nhật ký máy in giữ đủ 8 tuần; bộ cài kiểm chế độ đen trắng",
- "commit": "91ed117607e4e24046d8ecfef83f13d15836548f"
+ "date": "2026-12-18",
+ "notes": "In đen trắng đậm hơn: chữ màu (đỏ, xanh…) ra xám đậm, dễ đọc; in màu không đổi",
+ "commit": "d3018df3d29d266aba3b83c1bfdb8baa844b54ec"
 }
