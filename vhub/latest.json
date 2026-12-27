@@ -1,10 +1,10 @@
 {
- "version": "2.3.39",
- "tag": "vhub-2.3.39",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.39/vhub.exe",
- "sha256": "ed824d6e209434f582ef56e8143b674bc839ba9a43980075171e6505c8f3516e",
+ "version": "2.3.40",
+ "tag": "vhub-2.3.40",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.40/vhub.exe",
+ "sha256": "7cae1e98eee335fd28b8dc84aaefccd11da9112b574af393184d6b758f3533ec",
  "size": 37935616,
- "date": "2026-12-18",
- "notes": "In đen trắng đậm hơn: chữ màu (đỏ, xanh…) ra xám đậm, dễ đọc; in màu không đổi",
- "commit": "d3018df3d29d266aba3b83c1bfdb8baa844b54ec"
+ "date": "2026-12-27",
+ "notes": "Sửa máy in tem SP46: in ảnh từ điện thoại ra nền đen chữ trắng (lỗi của bản 2.3.39); in từ Android không còn bị cắt, trang tự co vừa tem",
+ "commit": "2207e3e173e139a2357106962c03d571c6eda109"
 }
