@@ -1,10 +1,10 @@
 {
- "version": "2.3.42",
- "tag": "vhub-2.3.42",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.42/vhub.exe",
- "sha256": "ecb40ac86beb83ecbd203ac666e2261d1f688c37fce446b3080e7eef8de4eac2",
+ "version": "2.3.43",
+ "tag": "vhub-2.3.43",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.3.43/vhub.exe",
+ "sha256": "32bdc28987a14bf47035183b9a43024a7634b63f451cbf83086ed40eb78efaec",
  "size": 37937152,
  "date": "2026-12-27",
  "notes": "In từ điện thoại tự kín tờ giấy trên mọi máy in: tệp nhỏ phóng to, tệp to thu nhỏ, không mất mép; iPhone chỉ còn khổ A4 ở máy Epson L3110",
- "commit": "b2465b9165b53a9ee298666d251d48bbf5a24170"
+ "commit": "939f6bf5d3f9e3b957c0033a0baad7d64488932d"
 }
