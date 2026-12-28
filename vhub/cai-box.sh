@@ -7,8 +7,9 @@
 #
 #   curl -fsSL https://raw.githubusercontent.com/quannh/quannh/main/vhub/cai-box.sh | sudo bash -s -- --tailscale-authkey <khóa>
 #
-# Chạy box bằng Docker (cups, airsaned, vhubd trong container — Q15): thêm `-s -- --docker` sau `sudo bash`
-# (lần đầu chuyển box đang cài máy chủ); box đã chuyển (có /opt/stacks/vhub/compose.yaml) tự nâng cấp bản Docker.
+# Box chạy bằng Docker (cups, airsaned, vhubd trong container — Q15): box mới có Docker Compose, box đã chuyển (có
+# /opt/stacks/vhub/compose.yaml) tự chọn; box đang cài thẳng lên Debian giữ nguyên kiểu đó tới khi thêm
+# `-s -- --docker` sau `sudo bash`. Chỉ bản Docker có đủ driver cho mọi loại máy in (docs/MA-TRAN-MAY-IN.md).
 #
 # Script này chỉ tải gói cài đúng phiên bản bên dưới từ GitHub Releases, KIỂM SHA-256 ghim sẵn
 # (gói bị tráo ⇒ dừng, không cài), giải nén rồi chạy vhub-box.sh hoặc vhub-box-docker.sh (ảnh Docker kiểm theo
@@ -21,9 +22,9 @@ vhub_cai_box() {
   # SIGHUP ⇒ xóa thư mục gói trong khi vhub-box.sh (bỏ qua SIGHUP) còn đang cài từ đó.
   # Lệnh con kế thừa, nên vhub-box.sh cũng bỏ qua ngay từ đầu.
   trap '' HUP
-  local ver="2.3.43"
-  local url="https://github.com/quannh/quannh/releases/download/vhub-2.3.43/vhub-box-arm64-2.3.43.tar.gz"
-  local sha="5b79ad8b06df21f07d84f4648c7c01dfb4af9f40e2844344899d1951eae97d71"
+  local ver="2.4.0"
+  local url="https://github.com/quannh/quannh/releases/download/vhub-2.4.0/vhub-box-arm64-2.4.0.tar.gz"
+  local sha="7e65f782671b770a5a81d70859158b3a7162f8655a0098f3991d99b5dfb58e6a"
 
   if [ "$(id -u)" != 0 ]; then
     echo "[LỖI] Cần quyền root — chạy: curl -fsSL … | sudo bash" >&2
@@ -62,7 +63,9 @@ vhub_cai_box() {
       *) args+=("$a") ;;
     esac
   done
-  [ ! -f /opt/stacks/vhub/compose.yaml ] || script=vhub-box-docker.sh
+  if [ -f /opt/stacks/vhub/compose.yaml ] || { [ ! -x /usr/local/bin/vhubd ] && docker compose version >/dev/null 2>&1; }; then
+    script=vhub-box-docker.sh
+  fi
   echo "[vhub] chạy $script"
   # </dev/null: script đang được bash đọc từ đường ống `curl | bash` — chương trình con đọc stdin
   # sẽ «nuốt» phần còn lại của script. vhub-box.sh không hỏi gì khi không có bàn phím.
