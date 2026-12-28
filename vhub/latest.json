@@ -1,10 +1,10 @@
 {
- "version": "2.4.0",
- "tag": "vhub-2.4.0",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.4.0/vhub.exe",
- "sha256": "fb1a53660fbb2bac4225e471f7e70481e06f2c090cdd4585cce3e3ff812ed68a",
- "size": 38563840,
+ "version": "2.5.0",
+ "tag": "vhub-2.5.0",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.5.0/vhub.exe",
+ "sha256": "2f9d0976ffac8fc31b6fb925afb2360a6655a77847d4ad585bfd1c0c2180b179",
+ "size": 39117824,
  "date": "2026-12-28",
- "notes": "Cắm máy in nào vào box cũng in được từ điện thoại: thử 388 loại, 378 loại in được. Máy nào cần driver riêng của hãng thì bấm Tải driver một lần; hãng chỉ có driver Windows thì máy tính này in hộ.",
- "commit": "a5a699b28975caa8d17687a47a1876ef0ad2212d"
+ "notes": "Cắm máy in nào vào box cũng in được từ điện thoại, không phải bấm gì: box tự tìm, tự tải, tự cài driver của hãng, kể cả hãng chỉ làm driver cho Windows. Máy in khổ lớn, máy in ảnh, laser Pantum, Ricoh, Kyocera, Toshiba, Konica Minolta in được luôn.",
+ "commit": "9e3255469e08afbd738181b0b947ed5d067a0e9f"
 }
