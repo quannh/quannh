@@ -1,10 +1,10 @@
 {
- "version": "2.5.2",
- "tag": "vhub-2.5.2",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.5.2/vhub.exe",
- "sha256": "8977e3e1b8d98bd00614e918f51cbf2310d8d36011a37d94af099236efbeee6d",
+ "version": "2.5.3",
+ "tag": "vhub-2.5.3",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.5.3/vhub.exe",
+ "sha256": "1ecf9257e2f113b8250e76a1fbde0f27f60e091669e6a41ff91fb11fbeecd9cb",
  "size": 38964736,
  "date": "2026-12-29",
- "notes": "Máy in thẻ, máy in ảnh, laser phải «hỏi đáp» với máy in (HiTi, Seaory) giờ in được từ điện thoại; trước đây báo xong mà không ra gì. Máy kẹt hay lắp nhầm ruy băng thì lệnh báo lỗi thay vì báo xong. Ảnh từ điện thoại giữ đúng tỉ lệ, không còn bị kéo dài. Vài máy Canon không còn đứng 30 giây trước khi in.",
- "commit": "9ce3430f0f458a980e7a5b72b7edfe9afd65c0b9"
+ "notes": "Vá 27 lỗ bảo mật đã biết của phần in trên box, giữ nguyên bản đang chạy tốt: máy lạ trong Wi-Fi không làm phần in dừng, không chạy được chương trình trên box qua lệnh in. In từ điện thoại và máy tính không đổi.",
+ "commit": "89a3c0424f50f9439ab05df25ffabe6e3672f9b0"
 }

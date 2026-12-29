@@ -22,9 +22,9 @@ vhub_cai_box() {
   # SIGHUP ⇒ xóa thư mục gói trong khi vhub-box.sh (bỏ qua SIGHUP) còn đang cài từ đó.
   # Lệnh con kế thừa, nên vhub-box.sh cũng bỏ qua ngay từ đầu.
   trap '' HUP
-  local ver="2.5.2"
-  local url="https://github.com/quannh/quannh/releases/download/vhub-2.5.2/vhub-box-arm64-2.5.2.tar.gz"
-  local sha="70b8632417b777387c863b376473afc6abd5ec78514ff10ab65c8974969f0abc"
+  local ver="2.5.3"
+  local url="https://github.com/quannh/quannh/releases/download/vhub-2.5.3/vhub-box-arm64-2.5.3.tar.gz"
+  local sha="c23fda1778f3924ea7363bf0b305558f3a994ee9423de5fb4d283359d0145f26"
 
   if [ "$(id -u)" != 0 ]; then
     echo "[LỖI] Cần quyền root — chạy: curl -fsSL … | sudo bash" >&2
