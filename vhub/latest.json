@@ -1,10 +1,10 @@
 {
- "version": "2.5.1",
- "tag": "vhub-2.5.1",
- "url": "https://github.com/quannh/quannh/releases/download/vhub-2.5.1/vhub.exe",
- "sha256": "acd700c9bc43078b155d36974dbed31f126013750cb440d9d21631fb1b9de212",
+ "version": "2.5.2",
+ "tag": "vhub-2.5.2",
+ "url": "https://github.com/quannh/quannh/releases/download/vhub-2.5.2/vhub.exe",
+ "sha256": "8977e3e1b8d98bd00614e918f51cbf2310d8d36011a37d94af099236efbeee6d",
  "size": 38964736,
  "date": "2026-12-29",
- "notes": "Driver của mọi máy in vhub đã thử nằm sẵn trên box: mất Internet vẫn cắm máy in vào là in được. Sửa 20 đời máy Fuji Xerox, Lenovo, Sharp, Xerox chỉ có driver Windows mà box không cài được driver.",
- "commit": "9e9f7948d049d555c114c2d9448b6e4e0a598854"
+ "notes": "Máy in thẻ, máy in ảnh, laser phải «hỏi đáp» với máy in (HiTi, Seaory) giờ in được từ điện thoại; trước đây báo xong mà không ra gì. Máy kẹt hay lắp nhầm ruy băng thì lệnh báo lỗi thay vì báo xong. Ảnh từ điện thoại giữ đúng tỉ lệ, không còn bị kéo dài. Vài máy Canon không còn đứng 30 giây trước khi in.",
+ "commit": "9ce3430f0f458a980e7a5b72b7edfe9afd65c0b9"
 }
